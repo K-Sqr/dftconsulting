@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DFT Consulting — Next.js Edition
+
+An elegant, premium React application built on Next.js, explicitly designed for high-net-worth small business owners.
+
+## Tech Stack
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Styling**: Tailwind CSS v4
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Typography**: Google Fonts (Cormorant Garamond for elegant serif headers, Inter for ultra-clean body text).
 
 ## Getting Started
 
-First, run the development server:
+1. Open your terminal in this directory (`dft-consulting-next`).
+2. Install the dependencies (already done for you during creation, but if you need to reinstall):
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Design Decisions
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Floating Aesthetics**: Removed all heavy, "boxy" borders and bands of color. The hero section now breathes with expansive negative space.
+- **Elegant Typography**: `Cormorant Garamond` brings a refined, high-end editorial feel that instantly signals "premium", while `Inter` ensures maximum readability for complex financial text.
+- **Sophisticated Palette Integration**: The original colors (Navy, Deep Navy, Rust, Gold, Cream) are preserved but used subtly. Rust is kept for deliberate accents, and Gold is used for elegant hairlines and decorative numbering.
+- **Smooth Animations**: Implementing `Framer Motion` for staggered list reveals, soft fade-ups on scroll, and seamless hover transitions.
+- **Asymmetric Balance**: Services and About sections now overlap or sit in offset grids, leaning into the premium portfolio aesthetics seen on high-end agency and personal brand sites.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing Content
+All content lives in `src/app/page.tsx`. Search for the text you want to change.
+The bio is marked with `PLACEHOLDER BIO, REPLACE`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+You can deploy this effortlessly on [Vercel](https://vercel.com/):
+1. Push this folder to a GitHub repository.
+2. Import the repository in Vercel.
+3. Vercel will automatically detect Next.js and build it.
